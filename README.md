@@ -1,3 +1,5 @@
+> **SUPERSEDED - November 28, 2026.** This design system has been replaced by **Quantum UI** (https://github.com/solorion-dev/quantum-ui), the official Solorion server UI kit/template and universal theme standard, by direct order of Scotty on Nov 28, 2026. All Solorion server apps and surfaces now build on Quantum UI. This repo is archived for reference only.
+
 # DSECT — Design System
 
 Extracted verbatim from `hub.dsect.net` (the DSECT Hub frontend) on 2026-09-20, then extended on
